@@ -1,12 +1,54 @@
 {
-  "image_id": "layout15_light_directional",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+    "layout15_light_directional.jpg280234": {
+        "filename": "layout15_light_directional.jpg",
+        "size": 280234,
+        "regions": [
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1186,
+                    "cy": 1107,
+                    "r": 279
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 419,
+                    "cy": 2226,
+                    "r": 318
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1137,
+                    "cy": 2177,
+                    "r": 372.15
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1782,
+                    "cy": 2274,
+                    "r": 276
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1100,
+                    "cy": 3198,
+                    "r": 305
+                },
+                "region_attributes": {}
+            }
+        ],
+        "file_attributes": {}
+    }
 }

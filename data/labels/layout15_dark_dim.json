@@ -1,12 +1,54 @@
 {
-  "image_id": "layout15_dark_dim",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+    "layout15_dark_dim.jpg131227": {
+        "filename": "layout15_dark_dim.jpg",
+        "size": 131227,
+        "regions": [
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 991,
+                    "cy": 1186,
+                    "r": 244
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1015,
+                    "cy": 1977,
+                    "r": 288
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1539,
+                    "cy": 1952,
+                    "r": 239
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 431,
+                    "cy": 1958,
+                    "r": 271
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 979,
+                    "cy": 2815,
+                    "r": 262.587
+                },
+                "region_attributes": {}
+            }
+        ],
+        "file_attributes": {}
+    }
 }

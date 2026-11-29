@@ -1,12 +1,54 @@
 {
-  "image_id": "layout14_dark_diffuse",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+    "layout14_dark_diffuse.jpg1466194": {
+        "filename": "layout14_dark_diffuse.jpg",
+        "size": 1466194,
+        "regions": [
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 546,
+                    "cy": 515,
+                    "r": 185
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1096,
+                    "cy": 952,
+                    "r": 250
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1601,
+                    "cy": 502,
+                    "r": 224
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 1458,
+                    "cy": 1485,
+                    "r": 230
+                },
+                "region_attributes": {}
+            },
+            {
+                "shape_attributes": {
+                    "name": "circle",
+                    "cx": 607,
+                    "cy": 1482,
+                    "r": 206
+                },
+                "region_attributes": {}
+            }
+        ],
+        "file_attributes": {}
+    }
 }
