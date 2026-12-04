@@ -1,12 +1,58 @@
 {
   "image_id": "layout19_light_directional",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+  "image_width": 3844,
+  "image_height": 2883,
+  "coin_count": 10,
+  "coins": [
+      {
+          "x": 1865,
+          "y": 2477,
+          "radius": 246.8
+      },
+      {
+          "x": 780,
+          "y": 1760,
+          "radius": 203.369
+      },
+      {
+          "x": 1544,
+          "y": 1757,
+          "radius": 200
+      },
+      {
+          "x": 2350,
+          "y": 1713,
+          "radius": 202
+      },
+      {
+          "x": 3108,
+          "y": 1720,
+          "radius": 147.636
+      },
+      {
+          "x": 1270,
+          "y": 1370,
+          "radius": 146
+      },
+      {
+          "x": 1931,
+          "y": 1090,
+          "radius": 213.37
+      },
+      {
+          "x": 1187,
+          "y": 883,
+          "radius": 194
+      },
+      {
+          "x": 2544,
+          "y": 800,
+          "radius": 174
+      },
+      {
+          "x": 1974,
+          "y": 287,
+          "radius": 190
+      }
+  ]
 }
