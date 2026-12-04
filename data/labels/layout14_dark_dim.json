@@ -1,54 +1,33 @@
 {
-    "layout14_dark_dim.jpg283176": {
-        "filename": "layout14_dark_dim.jpg",
-        "size": 283176,
-        "regions": [
-            {
-                "shape_attributes": {
-                    "name": "circle",
-                    "cx": 618,
-                    "cy": 433,
-                    "r": 247
-                },
-                "region_attributes": {}
-            },
-            {
-                "shape_attributes": {
-                    "name": "circle",
-                    "cx": 1287,
-                    "cy": 1069,
-                    "r": 345
-                },
-                "region_attributes": {}
-            },
-            {
-                "shape_attributes": {
-                    "name": "circle",
-                    "cx": 2000,
-                    "cy": 492,
-                    "r": 288
-                },
-                "region_attributes": {}
-            },
-            {
-                "shape_attributes": {
-                    "name": "circle",
-                    "cx": 618,
-                    "cy": 1690,
-                    "r": 261
-                },
-                "region_attributes": {}
-            },
-            {
-                "shape_attributes": {
-                    "name": "circle",
-                    "cx": 1686,
-                    "cy": 1792,
-                    "r": 315
-                },
-                "region_attributes": {}
-            }
-        ],
-        "file_attributes": {}
+  "image_id": "layout14_dark_dim",
+  "image_width": 2714,
+  "image_height": 2268,
+  "coin_count": 5,
+  "coins": [
+    {
+      "x": 618,
+      "y": 433,
+      "radius": 247
+    },
+    {
+      "x": 1287,
+      "y": 1069,
+      "radius": 345
+    },
+    {
+      "x": 2000,
+      "y": 492,
+      "radius": 288
+    },
+    {
+      "x": 618,
+      "y": 1690,
+      "radius": 261
+    },
+    {
+      "x": 1686,
+      "y": 1792,
+      "radius": 315
     }
+  ]
 }
