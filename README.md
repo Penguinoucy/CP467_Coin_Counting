@@ -85,13 +85,3 @@ are reported separately. Absent touching groups are not_evaluated/null, not zero
 Timing uses one OpenCV thread, three warm-ups and ten repeats per image on the recorded Linux
 execution machine, not Kevin's Mac. Disk I/O, drawing and scoring are excluded. See docs/hardware.json.
 Only eight arrangements are available and all labels remain unreviewed; these are preliminary results.
-
-## Put this on GitHub
-
-Follow PUSH_TO_GITHUB.md. Extract first and merge the folder contents, not the ZIP file.
-The ignore rules deliberately include the recorded midprogress/development_settings folders.
-New reproduction output folders remain ignored. No virtual environment or Git metadata is included.
-
-The implementation and draft were produced with coding assistance. Group members still need to
-review the code/labels, confirm actual contributions, collection details and schedule, and verify
-private instructor/TA access. Remaining role sections and final-report files are contribution templates.
