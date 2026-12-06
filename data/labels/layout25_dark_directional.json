@@ -1,12 +1,38 @@
 {
   "image_id": "layout25_dark_directional",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+  "image_width": 1200,
+  "image_height": 1600,
+  "coin_count": 6,
+  "coins": [
+    {
+      "x": 139,
+      "y": 527,
+      "radius": 87.168
+    },
+    {
+      "x": 621,
+      "y": 540,
+      "radius": 80.832
+    },
+    {
+      "x": 1053,
+      "y": 539,
+      "radius": 85.824
+    },
+    {
+      "x": 942,
+      "y": 1188,
+      "radius": 80.832
+    },
+    {
+      "x": 635,
+      "y": 863,
+      "radius": 65.856
+    },
+    {
+      "x": 335,
+      "y": 1197,
+      "radius": 91.392
+    }
+  ]
 }
