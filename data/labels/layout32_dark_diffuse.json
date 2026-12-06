@@ -1,12 +1,38 @@
 {
   "image_id": "layout32_dark_diffuse",
-  "annotation_status": "not_started",
-  "review_status": "not_reviewed",
-  "annotator": null,
-  "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+  "image_width": 1536,
+  "image_height": 2048,
+  "coin_count": 6,
+  "coins": [
+    {
+      "x": 618,
+      "y": 1269,
+      "radius": 134.185
+    },
+    {
+      "x": 611,
+      "y": 849,
+      "radius": 96.092
+    },
+    {
+      "x": 1247,
+      "y": 856,
+      "radius": 119.685
+    },
+    {
+      "x": 589,
+      "y": 476,
+      "radius": 124.846
+    },
+    {
+      "x": 397,
+      "y": 832,
+      "radius": 107.151
+    },
+    {
+      "x": 822,
+      "y": 832,
+      "radius": 112.558
+    }
+  ]
 }
