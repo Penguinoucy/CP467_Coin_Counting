@@ -1,12 +1,63 @@
 {
   "image_id": "layout40_light_dim",
-  "annotation_status": "not_started",
+  "annotation_status": "complete",
   "review_status": "not_reviewed",
-  "annotator": null,
+  "annotator": "Claude (AI-assisted): centres placed by eye, circles fitted to coin edges, every image visually checked",
   "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+  "image_width": 2016,
+  "image_height": 1512,
+  "coin_count": 10,
+  "coins": [
+    {
+      "x": 475.3,
+      "y": 210.4,
+      "radius": 119.1
+    },
+    {
+      "x": 1156.2,
+      "y": 254.6,
+      "radius": 102.5
+    },
+    {
+      "x": 886.7,
+      "y": 358.7,
+      "radius": 102.0
+    },
+    {
+      "x": 1336.8,
+      "y": 467.6,
+      "radius": 100.8
+    },
+    {
+      "x": 901.9,
+      "y": 640.8,
+      "radius": 101.0
+    },
+    {
+      "x": 1133.1,
+      "y": 733.5,
+      "radius": 100.9
+    },
+    {
+      "x": 1093.3,
+      "y": 491.2,
+      "radius": 138.9
+    },
+    {
+      "x": 484.0,
+      "y": 1029.6,
+      "radius": 106.5
+    },
+    {
+      "x": 493.7,
+      "y": 1250.7,
+      "radius": 105.1
+    },
+    {
+      "x": 1420.8,
+      "y": 1123.6,
+      "radius": 134.4
+    }
+  ],
+  "notes": "Not produced by the Hough or contour detectors. Needs review by a group member before final scoring."
 }

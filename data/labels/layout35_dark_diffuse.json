@@ -1,12 +1,43 @@
 {
   "image_id": "layout35_dark_diffuse",
-  "annotation_status": "not_started",
+  "annotation_status": "complete",
   "review_status": "not_reviewed",
-  "annotator": null,
+  "annotator": "Claude (AI-assisted): centres placed by eye, circles fitted to coin edges, every image visually checked",
   "reviewer": null,
-  "image_width": null,
-  "image_height": null,
-  "coin_count": null,
-  "coins": null,
-  "notes": ""
+  "image_width": 1512,
+  "image_height": 2016,
+  "coin_count": 6,
+  "coins": [
+    {
+      "x": 295.5,
+      "y": 860.2,
+      "radius": 124.7
+    },
+    {
+      "x": 549.7,
+      "y": 849.8,
+      "radius": 122.8
+    },
+    {
+      "x": 785.9,
+      "y": 849.5,
+      "radius": 108.8
+    },
+    {
+      "x": 1157.6,
+      "y": 548.4,
+      "radius": 121.6
+    },
+    {
+      "x": 479.3,
+      "y": 1394.6,
+      "radius": 151.3
+    },
+    {
+      "x": 1163.0,
+      "y": 1280.6,
+      "radius": 95.3
+    }
+  ],
+  "notes": "Not produced by the Hough or contour detectors. Needs review by a group member before final scoring."
 }
