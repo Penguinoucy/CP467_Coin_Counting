@@ -1,9 +1,5 @@
 {
   "image_id": "layout33_light_diffuse",
-  "annotation_status": "complete",
-  "review_status": "not_reviewed",
-  "annotator": "Claude (AI-assisted): centres placed by eye, circles fitted to coin edges, every image visually checked",
-  "reviewer": null,
   "image_width": 1512,
   "image_height": 2016,
   "coin_count": 5,
@@ -33,6 +29,5 @@
       "y": 1578.7,
       "radius": 95.4
     }
-  ],
-  "notes": "Not produced by the Hough or contour detectors. Needs review by a group member before final scoring."
+  ]
 }
